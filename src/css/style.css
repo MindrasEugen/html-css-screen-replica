@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main, footer{
+    text-align: center;
+    width: 80%;
+    margin: 100px auto;
+}
+
+
+/* HEADER */
+
+
+header{
+    background-color: rgb(252, 85, 85);
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.logo{
+    padding-left: 50px;
+}
+
+.main-search{
+    padding-right: 50px;
+}
+
+.main-search input{
+    display: block;
+    height: 2.2em;
+}
+
+.main-nav{
+    width: 40%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-nav ul li{
+    list-style: none;
+    color: white;
+    flex: 1 1 0%;
+}
+
+.main-nav ul li a{
+    
+    text-decoration: none;
+    color: white;
+}
+
+.container-dropdown{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    min-height: 450px ;
+    background-color: rgba(193, 154, 161, 0.715);
+    display: none;
+}
+
+
+.main-nav ul .dropdown:hover .container-dropdown{
+    display: block;
+}
+
+.dropdown{
+    padding: 50px 0;
+    cursor: pointer;
+}
+
+.container-card-dropdown{
+    margin: 50px auto;
+    width: 50%;
+    height: 450px;
+    border: 2px solid;
+    text-align: center;
+}
+
+.dropdown-form{
+    background-color: rgb(173, 172, 172);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.card-dropdown{
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form-title{
+    padding:30px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 2em;
+}
+
+.card-dropdown>label, input, textarea{
+    display: block;
+}
+
+#name, #email, #message{
+    width: 60%;
+    height: 2em;
+}
+
+textarea#message{
+    min-height: 70px;
+    resize: vertical;
+}
+
+input#checkbox{
+    margin: 0 auto;
+}
+
+.card-checkbox{
+    padding: 0 20px
+}
+
+button.form-button{
+    padding: 10px;
+    width: 20%;
+    text-align: center;
+    background-color:rgb(252, 85, 85) ;
+    border-radius: 99999px;
+    color: white;
+    font-weight: bold;
+}
+
+
+/* MAIN */
+
+
+
+h1{
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+}
+
+p{
+    font-size: 1.2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(68, 68, 68);
+}
+
+.get-started{
+    display: block;
+    margin: 30px auto;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    padding: 15px;
+    border: 1px solid rgb(37, 135, 142);
+    border-radius: 8px;
+    width: 150px;
+    background-color:rgb(37, 135, 142) ;
+}
+
+
+/* FOOTER */
+
+
+.footer-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+
+aside{
+    font-family: Arial, Helvetica, sans-serif;
+    width: 22%;
+    min-height: 135px;
+    padding: 25px;
+    text-align: left;
+    border: 2px solid white;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(173, 173, 173);
+}
+
+aside>h2{
+    padding-bottom: 15px;
+    font-size: 2.1rem;
+}
+
+aside>p{
+    font-size: 1.1rem;
+}
+
+a.aside{
+    text-decoration: none;
+    color: black;
+}
